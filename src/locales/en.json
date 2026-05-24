@@ -1,0 +1,19 @@
+{
+  "error.generic": "An error occurred while executing this command.",
+  "language.invalid": "Invalid language. Available: {languages}",
+  "language.changed": "Server language has been changed to: {language}",
+  "welcome.configured": "Welcome configuration has been saved.",
+  "welcome.default": "Welcome {user} to {server}! You are member number {count}.",
+  "moderation.no_reason": "No reason provided",
+  "moderation.user_not_found": "User was not found in this server.",
+  "moderation.cannot_ban": "I cannot ban this user.",
+  "moderation.cannot_kick": "I cannot kick this user.",
+  "moderation.cannot_timeout": "I cannot timeout this user.",
+  "moderation.banned": "Banned {user}. Reason: {reason}",
+  "moderation.kicked": "Kicked {user}. Reason: {reason}",
+  "moderation.timeout": "Timed out {user} for {minutes} min. Reason: {reason}",
+  "moderation.cleared": "Deleted {count} messages.",
+  "moderation.warned": "Warned {user}. Reason: {reason}. Total warnings: {count}",
+  "moderation.no_warnings": "{user} has no warnings.",
+  "moderation.warnings": "Warnings for {user}:\n{list}"
+}

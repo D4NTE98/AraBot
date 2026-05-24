@@ -1,0 +1,19 @@
+{
+  "error.generic": "Wystąpił błąd podczas wykonywania komendy.",
+  "language.invalid": "Nieprawidłowy język. Dostępne: {languages}",
+  "language.changed": "Język serwera został zmieniony na: {language}",
+  "welcome.configured": "Konfiguracja powitań została zapisana.",
+  "welcome.default": "Witaj {user} na serwerze {server}! Jesteś naszym użytkownikiem numer {count}.",
+  "moderation.no_reason": "Brak powodu",
+  "moderation.user_not_found": "Nie znaleziono użytkownika na serwerze.",
+  "moderation.cannot_ban": "Nie mogę zbanować tego użytkownika.",
+  "moderation.cannot_kick": "Nie mogę wyrzucić tego użytkownika.",
+  "moderation.cannot_timeout": "Nie mogę wyciszyć tego użytkownika.",
+  "moderation.banned": "Zbanowano {user}. Powód: {reason}",
+  "moderation.kicked": "Wyrzucono {user}. Powód: {reason}",
+  "moderation.timeout": "Wyciszono {user} na {minutes} min. Powód: {reason}",
+  "moderation.cleared": "Usunięto {count} wiadomości.",
+  "moderation.warned": "Nadano ostrzeżenie dla {user}. Powód: {reason}. Łącznie ostrzeżeń: {count}",
+  "moderation.no_warnings": "{user} nie ma ostrzeżeń.",
+  "moderation.warnings": "Ostrzeżenia użytkownika {user}:\n{list}"
+}
